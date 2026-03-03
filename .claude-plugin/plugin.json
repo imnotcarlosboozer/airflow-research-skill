@@ -1,0 +1,8 @@
+{
+  "name": "research-agent-plugin",
+  "description": "Automated research tool that generates comprehensive markdown reports using custom prompts and deep research capabilities",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vishwas Srinivasan"
+  }
+}
