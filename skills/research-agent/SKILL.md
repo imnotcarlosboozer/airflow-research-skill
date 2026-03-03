@@ -1,5 +1,6 @@
 ---
 name: research-agent
+# prettier-ignore
 description: This skill should be used when the user asks to "research a company", "generate a research report", "analyze a company", provides a company name with research instructions, or discusses automated company research and analysis using custom prompts.
 version: 1.0.0
 ---
